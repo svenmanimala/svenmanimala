@@ -8,19 +8,10 @@ Computer Science & Engineering student at Cambridge Institute of Technology, Ben
 
 * **Links:** [LinkedIn](https://linkedin.com/in/sven-manimala)
 
-### Selected Projects
-
-| Project | Overview | Technologies | 
-| ----- | ----- | ----- | 
-| [**Career Pilot**](https://career-pilot-agent.streamlit.app/) | AI career auditing and outreach assistant built for the Nebius x NVIDIA Global AI Hackathon | Python, Streamlit, Nemotron-3, Tavily | 
-| **YourNextWatch** | Intelligent movie recommendation web app powered by the Gemini API | TypeScript, Gemini API | 
-| **TuneMatch** | Clean music discovery and recommendation interface | JavaScript, HTML, CSS | 
-| **Movie Recommender** | Content-based filtering dashboard using cosine similarity on TMDB metadata | Python, Streamlit, Hugging Face | 
-
 ### Technical Stack
 
 * **Languages:** Python, C, C++, JavaScript, TypeScript, SQL
 
-* **Web & Frameworks:** HTML5, CSS3, Streamlit, FastAPI
+* **Web & Frameworks:** HTML5, CSS3, Streamlit, FastAPI, Vercel, TypeScript 
 
-* **Developer Tools:** Git, GitHub, Linux, Autodesk Fusion
+* **Developer Tools:** Git, GitHub, Autodesk Fusion, Visual Studio Code
