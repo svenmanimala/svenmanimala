@@ -4,7 +4,7 @@ Computer Science & Engineering student at Cambridge Institute of Technology, Ben
 
 * **Current Focus:** Full-stack web development, AI integrations, and campus tech communities
 
-* **Community:** Web Development Team at GDG on Campus (CIT) · Member of "The Builders" at Ad Astra CIT
+* **Community:** WebDev and DevOps Team at GDG on Campus (CIT) · Member of "The Builders" at Ad Astra CIT
 
 * **Links:** [LinkedIn](https://linkedin.com/in/sven-manimala)
 
