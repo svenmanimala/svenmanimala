@@ -12,6 +12,6 @@ Computer Science & Engineering student at Cambridge Institute of Technology, Ben
 
 * **Languages:** Python, C, C++, JavaScript, TypeScript, SQL
 
-* **Web & Frameworks:** HTML5, CSS3, Streamlit, FastAPI, Vercel, TypeScript 
+* **Web & Frameworks:** HTML5, CSS3, Streamlit, FastAPI, JavaScript, TypeScript 
 
 * **Developer Tools:** Git, GitHub, Autodesk Fusion, Visual Studio Code
